@@ -23,6 +23,8 @@ Ik ben begonnen met inspiratie zoeken, en gelukkig is het apocalyptische thema p
 
 ### `Bouwen`
 
+
+
 `Mobile`
 
 <img width="200" alt="Screenshot 2023-12-22 at 13 12 59" src="https://github.com/Marwaxhello/back-to-static-creative-coding/assets/112861555/92d852f3-a120-4474-ac7d-9649804ad787">
