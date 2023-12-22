@@ -21,6 +21,112 @@ Ik ben begonnen met inspiratie zoeken, en gelukkig is het apocalyptische thema p
 
 ## Bouwen
 
+```html
+    <section class="waveWrapper waveAnimation">
+    <article class="waveWrapperInner bgTop">
+      <aside
+        class="wave waveTop"
+        style="background-image: url('http://front-end-noobs.com/jecko/img/wave-top.png')"
+      ></aside>
+    </article>
+
+    <article class="waveWrapperInner bgMiddle">
+      <aside
+        class="wave waveMiddle"
+        style="background-image: url('http://front-end-noobs.com/jecko/img/wave-mid.png')"
+      ></aside>
+    </article>
+
+    <article class="waveWrapperInner bgBottom">
+      <aside
+        class="wave waveBottom"
+        style="background-image: url('http://front-end-noobs.com/jecko/img/wave-bot.png')"
+      ></aside>
+    </article>
+
+    <img src="./bloody-handprint-4.png" alt="bloody handprint" loading="lazy" />
+    </section>
+```
+
+```css
+  @keyframes move_wave {
+    0% {
+      transform: translateX(0) translateZ(0) scaleY(1);
+    }
+    50% {
+      transform: translateX(-25%) translateZ(0) scaleY(0.55);
+    }
+    100% {
+      transform: translateX(-50%) translateZ(0) scaleY(1);
+    }
+  }
+```
+
+```css
+  @import url("https://fonts.cdnfonts.com/css/apocalypse");
+
+  h1 {
+    font-family: "Apocalypse", sans-serif;
+    font-size: 7em;
+    color: #b00808;
+    position: absolute;
+    left: 1em;
+    margin-top: 2em;
+    z-index: 999; /* Ensure the h1 is on top */
+    animation:
+      fallHard 2s cubic-bezier(0.4, 0, 0.2, 1),
+      fall 5s ease-in-out; /* Combine both animations */
+    text-align: left;
+  }
+
+  /* Keyframes */
+  @keyframes fallHard {
+    0% {
+      transform: translateY(-100vh);
+    }
+
+    50% {
+      transform: translateY(-25vh);
+      opacity: 1;
+    }
+
+    25%,
+    55%,
+    75%,
+    87%,
+    97%,
+    100% {
+      transform: translateY(0);
+    }
+  }
+```
+
+```css
+  img {
+    position: absolute;
+    top: 40%;
+    left: 60%;
+    z-index: 1000;
+    rotate: 9deg;
+    animation: glitch 4s linear infinite;
+    width: 400px;
+    height: 450px;
+  }
+
+  @keyframes glitch {
+    2%,
+    64% {
+      transform: translate(2px, 0) skew(0deg);
+    }
+    4%,
+    60% {
+      transform: translate(-2px, 0) skew(0deg);
+    }
+    62% {
+      transform: translate(0, 0) skew(5deg);
+    }
+  }
+```
 ### Responsive
 
 `Mobile`
