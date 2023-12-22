@@ -178,6 +178,67 @@ Ik ben begonnen met inspiratie zoeken, en gelukkig is het apocalyptische thema p
     }
   }
 ```
+
+```css
+  /* Media Queries Tablet */
+  @media only screen and (min-width: 601px) and (max-width: 1024px) {
+    h1 {
+      font-size: 4em;
+      left: 1.4em;
+      top:20%;
+      
+    }
+
+    p {
+      font-size: 1.2em;
+      width: 80%;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+
+    img {
+      top: 55%;
+      left: 65%;
+      transform: translateX(-50%);
+      width: 300px;
+      height: 350px;
+    }
+  }
+
+  /* Media Queries Mobile */
+  @media (max-width: 600px) {
+    h1 {
+      font-size: 3em;
+      left: 0.7em;
+      right: 1em;
+      margin-right: 2em;
+      /* top:30%; */
+    }
+
+    p {
+      font-size: 0.8em;
+      width: 78%;
+      top: 45%;
+      margin-left: 4.5em;
+      right: 1em;
+    }
+
+    img {
+      top: 58%;
+      width: 200px;
+      height: 250px;
+    }
+  }
+```
+
+## Integreren
+De creative-coding website heb ik live gezet met Netlifly.
+
+<img width="600" alt="Screenshot 2023-12-22 at 10 39 25" src="https://github.com/Marwaxhello/back-to-static-creative-coding/assets/112861555/31beb47a-5594-4254-aab9-55de700cc210">
+
+## Testen
+
 ### Responsive
 
 `Mobile`
@@ -192,12 +253,3 @@ Ik ben begonnen met inspiratie zoeken, en gelukkig is het apocalyptische thema p
 
 <img width="600" alt="Screenshot 2023-12-22 at 13 14 28" src="https://github.com/Marwaxhello/back-to-static-creative-coding/assets/112861555/f7650e9b-af93-4e22-9cf3-06718e99eef9">
 
-
-
-
-## Integreren
-De creative-coding website heb ik live gezet met Netlifly.
-
-<img width="600" alt="Screenshot 2023-12-22 at 10 39 25" src="https://github.com/Marwaxhello/back-to-static-creative-coding/assets/112861555/31beb47a-5594-4254-aab9-55de700cc210">
-
-## Testen
