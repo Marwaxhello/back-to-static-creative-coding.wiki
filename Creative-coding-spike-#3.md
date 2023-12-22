@@ -23,6 +23,19 @@ Ik ben begonnen met inspiratie zoeken, en gelukkig is het apocalyptische thema p
 
 ### `Bouwen`
 
+`Mobile`
+
+<img width="200" alt="Screenshot 2023-12-22 at 13 12 59" src="https://github.com/Marwaxhello/back-to-static-creative-coding/assets/112861555/92d852f3-a120-4474-ac7d-9649804ad787">
+
+`Tablet`
+
+<img width="300" alt="Screenshot 2023-12-22 at 13 24 53" src="https://github.com/Marwaxhello/back-to-static-creative-coding/assets/112861555/88e6c178-e754-49f3-9a15-6bb99e7e89c3">
+
+`Desktop`
+
+<img width="600" alt="Screenshot 2023-12-22 at 13 14 28" src="https://github.com/Marwaxhello/back-to-static-creative-coding/assets/112861555/f7650e9b-af93-4e22-9cf3-06718e99eef9">
+
+
 
 
 ### `Integreren`
