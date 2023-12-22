@@ -2,9 +2,7 @@
 
 ### `Analyseren`
 
-Voor mijn derde roulet heb ik een interessante opdracht gekregen.
-
-#### `HORRIFIC POST-APOCOLIPTIC WAVE`
+`Roulete: HORRIFIC POST-APOCOLIPTIC WAVE`
 
 
 ### `Ontwerpen`
