@@ -239,6 +239,12 @@ De creative-coding website heb ik live gezet met Netlifly.
 
 ## Testen
 
+### Lighthouse test
+Ik heb een lighthouse-test uitgevoerd om zowel de prestaties als de toegankelijkheid te beoordelen, en de resultaten zijn buitengewoon positief!
+
+<img width="600" alt="Screenshot 2024-01-16 at 19 53 17" src="https://github.com/Marwaxhello/back-to-static-creative-coding/assets/112861555/73693d23-afda-41b2-bbf8-de092340b032">
+
+
 ### Responsive
 
 `Mobile`
