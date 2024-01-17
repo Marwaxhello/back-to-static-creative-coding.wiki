@@ -20,6 +20,7 @@ Ik ben begonnen met inspiratie zoeken, en gelukkig is het apocalyptische thema p
 
 
 ## Bouwen
+Hier heb ik drie afbeeldingen van golven geïmplementeerd. Je kunt ook mijn codestructuur bekijken.
 
 ```html
     <section class="waveWrapper waveAnimation">
@@ -178,6 +179,7 @@ Ik ben begonnen met inspiratie zoeken, en gelukkig is het apocalyptische thema p
     }
   }
 ```
+**Media Queries**
 
 ```css
   /* Media Queries Tablet */
