@@ -20,6 +20,11 @@ Ik ben begonnen met inspiratie zoeken, en gelukkig is het apocalyptische thema p
 
 
 ## Bouwen
+
+**Mappenstructuur/Componenten**
+
+<img width="250" alt="Screenshot 2024-01-17 at 09 35 38" src="https://github.com/Marwaxhello/back-to-static-creative-coding/assets/112861555/940ccebf-245a-4d0e-a6c2-90d4309c19b2">
+
 Hier heb ik drie afbeeldingen van golven geïmplementeerd. Je kunt ook mijn codestructuur bekijken.
 
 ```html
