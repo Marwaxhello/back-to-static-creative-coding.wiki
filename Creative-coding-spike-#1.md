@@ -1,5 +1,7 @@
 ### `MAGIC BALLENBAK BUBBLEGUM TEXT ANIMATIE`
 
+### Ideeen
+
 Hier had ik het idee om een leuke ballenbak te bouwen met de text bovenop met een bubblegum font en sparkles (magic).
 
 ### Ballenbak inspo
